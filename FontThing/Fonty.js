@@ -7,10 +7,13 @@ function applyDynamicFont() {
     // Otherwise, leave it as the default font
     if (day === 1 && month === 3) {
         document.body.classList.add('you_fool');
+        console.log("Font applied");
     } else if (day === 13 && month === 11) {
         document.body.classList.add('you_fool')
+        console.log("Font applied");
     } else {
         document.body.classList.remove('you_fool');
+        console.log("Fish")
     }
 }
 
